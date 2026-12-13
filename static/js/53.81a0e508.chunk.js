@@ -58,16 +58,16 @@
     @media (max-width: 768px) {
         padding: 18px 20px 22px 20px;
     }
-`,h=(0,r.ZP)(p)`
+`,c=(0,r.ZP)(p)`
     text-align: left;
 
     & > p:first-of-type {
         margin-top: 0;
     }
-`,l=(0,r.ZP)(p)`
+`,h=(0,r.ZP)(p)`
     position: relative;
     overflow: visible;
-`,c=r.ZP.section`
+`,l=r.ZP.section`
     width: 80%;
     max-width: 80%;
     margin-left: auto;
@@ -436,7 +436,7 @@
     @media (max-width: 768px) {
         min-height: 0;
     }
-`,I=r.ZP.div`
+`,N=r.ZP.div`
     display: flex;
     position: relative;
     text-align: left;
@@ -456,7 +456,7 @@
 `,O=(0,r.ZP)($)`
     margin: 0 auto;
     padding-bottom: 40px;
-`,S=r.ZP.div`
+`,D=r.ZP.div`
     display: flex;
     height: 160px;
     width: 100%;
@@ -476,7 +476,7 @@
         height: 90px;
         font-size: 28px;
     }
-`,D=r.ZP.h1`
+`,I=r.ZP.h1`
     font-family: 'Inter';
     font-size: 51px;
     font-weight: 600;
@@ -504,9 +504,9 @@
         font-size: 48px;
         margin-top: 7px;
     }
-`,N=(0,r.ZP)(D)`
+`,L=(0,r.ZP)(I)`
     margin-bottom: 24px;
-`,M=r.ZP.p`
+`,B=r.ZP.p`
     font-family: 'Inter';
     font-size: 51px;
     color: ${e=>e.theme.textColor};
@@ -534,14 +534,14 @@
         font-size: 48px;
         margin-top: 7px;
     }
-`,L=(0,r.ZP)(M)`
+`,M=(0,r.ZP)(B)`
     margin-bottom: 22px;
     margin-left: auto;
     margin-right: auto;
     width: 80%;
     max-width: 80%;
     box-sizing: border-box;
-`,B=r.ZP.p`
+`,S=r.ZP.p`
     font-family: 'Inter';
     font-size: 21px;
     color: ${e=>e.theme.textColor};
@@ -569,7 +569,7 @@
     @media (min-width: 769px) and (max-width: 1000px) {
         font-size: 18px;
     }
-`,F=r.ZP.p`
+`,T=r.ZP.p`
     font-family: 'Inter';
     font-size: 21px;
     color: ${e=>e.theme.textColor};
@@ -593,7 +593,7 @@
     @media (min-width: 769px) and (max-width: 1000px) {
         font-size: 18px;
     }
-`,T=r.ZP.p`
+`,F=r.ZP.p`
     font-family: 'Inter';
     opacity: 1;
     font-size: 24px;
@@ -635,7 +635,7 @@
     @media (min-width: 1001px) and (max-width: 1350px) {
         font-size: 26px;
     }
-`,U=r.ZP.p`
+`,V=r.ZP.p`
     font-family: 'Inter';
     font-size: 19px;
     color: ${e=>e.theme.textColor};
@@ -669,9 +669,9 @@
     @media (min-width: 1001px) and (max-width: 1350px) {
         font-size: 16px;
     }
-`,V=(0,r.ZP)(U)`
+`,E=(0,r.ZP)(V)`
     font-style: italic;
-`,E=r.ZP.img`
+`,U=r.ZP.img`
     display: block;
     height: 160px;
     width: auto;
@@ -679,7 +679,7 @@
     margin: 18px auto 8px auto;
     object-fit: contain;
     transition: all 1.5s ease-in-out;
-`,R=(0,r.ZP)(E)`
+`,R=(0,r.ZP)(U)`
     @media (max-width: 768px) {
         height: 120px;
         margin-top: 10px;
@@ -693,7 +693,7 @@
     @media (min-width: 1001px) and (max-width: 1350px) {
         height: 160px;
     }
-`,Y=(0,r.ZP)(E)`
+`,Y=(0,r.ZP)(U)`
     @media (max-width: 768px) {
         height: 110px;
         margin-top: 15px;
@@ -707,7 +707,7 @@
     @media (min-width: 1001px) and (max-width: 1350px) {
         height: 150px;
     }
-`,H=(0,r.ZP)(E)`
+`,q=(0,r.ZP)(U)`
     @media (max-width: 768px) {
         height: 110px;
         margin-top: 10px;
@@ -721,7 +721,7 @@
     @media (min-width: 1001px) and (max-width: 1350px) {
         height: 150px;
     }
-`,W=(0,r.ZP)(E)`
+`,H=(0,r.ZP)(U)`
     @media (max-width: 768px) {
         height: 110px;
         margin-top: 10px;
@@ -735,7 +735,7 @@
     @media (min-width: 1001px) and (max-width: 1350px) {
         height: 150px;
     }
-`,q=(0,r.ZP)(E)`
+`,K=(0,r.ZP)(U)`
     @media (max-width: 768px) {
         height: 120px;
         margin-top: 10px;
@@ -749,7 +749,7 @@
     @media (min-width: 1001px) and (max-width: 1350px) {
         height: 150px;
     }
-`,K=r.ZP.img`
+`,Q=r.ZP.img`
     display: block;
     height: 160px;
     width: auto;
@@ -761,11 +761,11 @@
     @media (max-width: 768px) {
         height: 120px;
     }
-`,Q=r.ZP.a`
+`,W=r.ZP.a`
     display: flex;
     text-decoration: None;
     color: ${e=>e.theme.textColor};
 
     transition: all 1.5s ease-in-out;
-`,X=JSON.parse('{"0001.JPG":["people","nature"],"0002.JPG":["objects"],"0003.JPG":["nature"],"0004.JPG":["people","nature"],"0005.JPG":["objects"],"0006.JPG":["nature"],"0007.JPG":["people","objects"],"0008.JPG":["people","nature"],"0009.JPG":["animals"],"0010.JPG":["objects"],"0011.JPG":["objects"],"0012.JPG":["objects"],"0013.JPG":["nature"],"0014.JPG":["nature"],"0015.JPG":["people"],"0016.JPG":["objects"],"0017.JPG":["objects"],"0018.JPG":["people","nature"],"1357.JPG":["people"],"1547.JPG":["objects"],"2038.JPG":["objects","nature"],"2826.JPG":["animals"],"3260.JPG":["people","objects"]}');const ee=t.p+"static/media/blackjack.9f28c9c3386478704065beaf87d08b9b.svg";const ie=t.p+"static/media/dashboard.0d11cdd7e27907b1b7a3859d5d8b145c.svg";const te=t.p+"static/media/football.e80026b620a71d68c02f59c2632d4514.svg";const ae=t.p+"static/media/webscraping.44164dab492378c975021879c3bcb1e5.svg";const re=t.p+"static/media/maze.854045791bca60d6eeb1e3f9ec6c5718.svg";const ne=t.p+"static/media/chess-board.8ff910bcd8e57ae9e1f7922c1688665d.svg";var oe=t(2318),se=t(9660),de=t(934),xe=t(184);const pe="https://sndw1.shinyapps.io/dashboard/",he="https://github.com/danielwong83/blackjack",le="https://github.com/danielwong83/yahoo_finance_scraper",ce="https://github.com/danielwong83/maze_game",me=t(7590),ge=me.keys().sort().map((e=>({fileName:e.replace(/^\.\//,""),src:me(e)}))),fe=[{id:"nature",label:"Nature"},{id:"people",label:"People"},{id:"animals",label:"Animals"},{id:"objects",label:"Objects"}],be=()=>{const e=(0,a.useRef)(null),[i,t]=(0,a.useState)(null),[r,n]=(0,a.useState)(!1),o=(0,a.useMemo)((()=>null==i?ge:ge.filter((e=>{const t=X[e.fileName];return Array.isArray(t)&&t.includes(i)}))),[i]),s=(0,a.useCallback)((e=>{t((i=>i===e?null:e))}),[]);(0,a.useLayoutEffect)((()=>{const i=e.current;i&&(i.scrollLeft=0,i.scrollTop=0)}),[i]);const d=Math.min(o.length,12),x=e=>{e.preventDefault()};return(0,xe.jsxs)(c,{"aria-label":"Film photography gallery",children:[(0,xe.jsx)(y,{role:"group","aria-label":"Photo categories",children:(0,xe.jsxs)(G,{children:[(0,xe.jsx)(J,{children:fe.map((e=>{const t=i===e.id;return(0,xe.jsx)(z,{type:"button",$active:t,"aria-pressed":t,onClick:()=>s(e.id),children:e.label},e.id)}))}),(0,xe.jsx)(k,{type:"button","aria-label":r?"Show film strip in color":"Show film strip in grayscale","aria-pressed":r,$grayscaleOn:r,onClick:()=>n((e=>!e))})]})}),(0,xe.jsx)(m,{children:(0,xe.jsx)(l,{children:0===o.length?(0,xe.jsx)(Z,{children:"No photos match this category yet. Choose another category, clear the selection, or add labels in src/data/filmCategories.json."}):(0,xe.jsx)(g,{children:(0,xe.jsx)(f,{ref:e,children:(p=o,h=d,$=r,(0,xe.jsxs)(b,{onContextMenu:x,children:[(0,xe.jsx)(w,{"aria-hidden":!0}),(0,xe.jsx)(u,{"data-film-strip-frames":!0,children:p.map(((e,i)=>{let{src:t,fileName:a}=e;return(0,xe.jsx)(j,{children:(0,xe.jsx)(P,{onContextMenu:x,children:(0,xe.jsx)(v,{src:t,alt:"","data-film-grayscale":$?"true":void 0,loading:i<h?"eager":"lazy",draggable:!1,onDragStart:x})})},a)}))}),(0,xe.jsx)(w,{"aria-hidden":!0,$isBottom:!0})]}))})})})})]});var p,h,$},we=()=>(0,xe.jsx)(o,{children:(0,xe.jsxs)(s,{children:[(0,xe.jsxs)(d,{children:[(0,xe.jsx)(N,{children:"About Me"}),(0,xe.jsx)(x,{children:(0,xe.jsxs)(h,{children:[(0,xe.jsx)(B,{bold:!0,children:"Services I Offer (use at your own risk):"}),(0,xe.jsxs)(F,{children:["\u2022"," Wedding Photography on Film"]}),(0,xe.jsxs)(F,{children:["\u2022"," Disney+ Show Recommendations"]}),(0,xe.jsx)(B,{italic:!0,children:"Contact Info on Home Page"})]})})]}),(0,xe.jsx)(L,{children:"Captured on Film"}),(0,xe.jsx)(be,{}),(0,xe.jsx)(L,{children:"Projects"}),(0,xe.jsxs)(_,{children:[(0,xe.jsxs)(A,{children:[(0,xe.jsx)(Q,{href:"/",children:(0,xe.jsx)(R,{src:de})}),(0,xe.jsxs)(I,{children:[(0,xe.jsx)(T,{children:(0,xe.jsx)(Q,{href:"/",children:"Tennis Arbitrage"})}),(0,xe.jsx)(V,{children:"No Description Available"})]})]}),(0,xe.jsxs)(C,{children:[(0,xe.jsx)(Q,{href:"/",children:(0,xe.jsx)(R,{src:se})}),(0,xe.jsxs)(I,{children:[(0,xe.jsx)(T,{children:(0,xe.jsx)(Q,{href:"/",children:" Systematic Spread Trading in the NBA Betting Market"})}),(0,xe.jsx)(U,{children:"To create a prediction model that can calculate the spread between two teams. "})]})]}),(0,xe.jsxs)(C,{children:[(0,xe.jsx)(Q,{href:"/",children:(0,xe.jsx)(Y,{src:te})}),(0,xe.jsxs)(I,{children:[(0,xe.jsx)(T,{children:(0,xe.jsx)(Q,{href:"/",children:"Football xG Modelling + Betting"})}),(0,xe.jsxs)(U,{children:["To find the expected goals scored per football match, and using the results to bet on Over/Under 2.5 goal prop."," "]})]})]}),(0,xe.jsxs)(C,{children:[(0,xe.jsx)(Q,{href:ce,target:"_blank",rel:"noopener noreferrer",children:(0,xe.jsx)(Y,{src:re})}),(0,xe.jsxs)(I,{children:[(0,xe.jsx)(T,{children:(0,xe.jsx)(Q,{href:ce,target:"_blank",rel:"noopener noreferrer",children:"Maze Memory Game"})}),(0,xe.jsx)(U,{children:"A game where you have to have to memorize the path process to reach the finishing point. "})]})]}),(0,xe.jsxs)(C,{children:[(0,xe.jsx)(Q,{href:pe,target:"_blank",rel:"noopener noreferrer",children:(0,xe.jsx)(H,{src:ie})}),(0,xe.jsxs)(I,{children:[(0,xe.jsx)(T,{children:(0,xe.jsx)(Q,{href:pe,target:"_blank",rel:"noopener noreferrer",children:"Actuarial Dashboard"})}),(0,xe.jsx)(U,{children:"A dashboard with relevant actuarial statistics for the life insurance industry, including mortality and critical illness data."})]})]}),(0,xe.jsxs)(C,{children:[(0,xe.jsx)(Q,{href:le,target:"_blank",rel:"noopener noreferrer",children:(0,xe.jsx)(W,{src:ae})}),(0,xe.jsxs)(I,{children:[(0,xe.jsx)(T,{children:(0,xe.jsx)(Q,{href:le,target:"_blank",rel:"noopener noreferrer",children:"Yahoo Finance Scraper"})}),(0,xe.jsx)(U,{children:"A tool that scrapes Yahoo Finance and finds current and historic prices of financial derivatives, and data can be exported to an excel."})]})]}),(0,xe.jsxs)(C,{children:[(0,xe.jsx)(Q,{href:he,target:"_blank",rel:"noopener noreferrer",children:(0,xe.jsx)(q,{src:ee})}),(0,xe.jsxs)(I,{children:[(0,xe.jsx)(T,{children:(0,xe.jsx)(Q,{href:he,target:"_blank",rel:"noopener noreferrer",children:"BlackJack (4 Players)"})}),(0,xe.jsx)(U,{children:"A recreation of the famous casino game, and one of my first code where OOP was utilised."})]})]})]}),(0,xe.jsx)(L,{children:"Pages"}),(0,xe.jsxs)(O,{children:[(0,xe.jsxs)(C,{children:[(0,xe.jsx)(Q,{href:"/#/home_vers_1",children:(0,xe.jsx)(S,{children:"V1.0"})}),(0,xe.jsxs)(I,{children:[(0,xe.jsx)(T,{children:(0,xe.jsx)(Q,{href:"/#/home_vers_1",children:"Landing Page"})}),(0,xe.jsx)(U,{children:"Stickman"})]})]}),(0,xe.jsxs)(C,{children:[(0,xe.jsx)(Q,{href:"/#/home_vers_2",children:(0,xe.jsx)(S,{children:"V2.0"})}),(0,xe.jsxs)(I,{children:[(0,xe.jsx)(T,{children:(0,xe.jsx)(Q,{href:"/#/home_vers_2",children:"Landing Page"})}),(0,xe.jsx)(U,{children:"Index Card"})]})]}),(0,xe.jsxs)(C,{children:[(0,xe.jsx)(Q,{href:"/#/home_vers_3",children:(0,xe.jsx)(S,{children:"V2.1"})}),(0,xe.jsxs)(I,{children:[(0,xe.jsx)(T,{children:(0,xe.jsx)(Q,{href:"/#/home_vers_3",children:"Landing Page"})}),(0,xe.jsx)(U,{children:"Name Card"})]})]}),(0,xe.jsxs)(C,{children:[(0,xe.jsx)(Q,{href:"/#/home_vers_4",children:(0,xe.jsx)(S,{children:"V3.0.1"})}),(0,xe.jsxs)(I,{children:[(0,xe.jsx)(T,{children:(0,xe.jsx)(Q,{href:"/#/home_vers_4",children:"Landing Page"})}),(0,xe.jsx)(U,{children:"Say hi?"})]})]}),(0,xe.jsxs)(C,{children:[(0,xe.jsx)(Q,{href:"/#/chelsea_21_22",children:(0,xe.jsx)(K,{src:oe.Z})}),(0,xe.jsxs)(I,{children:[(0,xe.jsx)(T,{children:(0,xe.jsx)(Q,{href:"/#/chelsea_21_22",children:"Chelsea 2021-2022"})}),(0,xe.jsx)(U,{children:"Drag Around"})]})]}),(0,xe.jsxs)(C,{children:[(0,xe.jsx)(Q,{href:"/#/chelsea",children:(0,xe.jsx)(K,{src:oe.Z})}),(0,xe.jsxs)(I,{children:[(0,xe.jsx)(T,{children:(0,xe.jsx)(Q,{href:"/#/chelsea",children:"Chelsea"})}),(0,xe.jsx)(U,{children:"my team tactics"})]})]}),(0,xe.jsxs)(C,{children:[(0,xe.jsx)(Q,{href:"/#/chess",children:(0,xe.jsx)(K,{src:ne})}),(0,xe.jsxs)(I,{children:[(0,xe.jsx)(T,{children:(0,xe.jsx)(Q,{href:"/#/chess",children:"Chess"})}),(0,xe.jsx)(U,{children:"my chess journey"})]})]})]})]})})},7590:(e,i,t)=>{var a={"./0001.JPG":925,"./0002.JPG":98,"./0003.JPG":8786,"./0004.JPG":2822,"./0005.JPG":8724,"./0006.JPG":2828,"./0007.JPG":655,"./0008.JPG":5326,"./0009.JPG":5265,"./0010.JPG":5703,"./0011.JPG":6619,"./0012.JPG":3076,"./0013.JPG":0,"./0014.JPG":7415,"./0015.JPG":8895,"./0016.JPG":2743,"./0017.JPG":2686,"./0018.JPG":2457,"./1357.JPG":2048,"./1547.JPG":2808,"./2038.JPG":365,"./2826.JPG":6041,"./3260.JPG":4339};function r(e){var i=n(e);return t(i)}function n(e){if(!t.o(a,e)){var i=new Error("Cannot find module '"+e+"'");throw i.code="MODULE_NOT_FOUND",i}return a[e]}r.keys=function(){return Object.keys(a)},r.resolve=n,e.exports=r,r.id=7590},925:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/0001.25f7f33edd2b01e0a46d.JPG"},98:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/0002.13c34007042f824051d5.JPG"},8786:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/0003.4fffbe570de62b5cb152.JPG"},2822:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/0004.4522aac739444e5c35a2.JPG"},8724:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/0005.53ebc49c970b3c5251b1.JPG"},2828:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/0006.9f662403ed7411e5a977.JPG"},655:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/0007.bba127ea4d7e8a4e9167.JPG"},5326:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/0008.a1dc23e4572d07624c2a.JPG"},5265:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/0009.bc3a54f4f123078df1d5.JPG"},5703:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/0010.d42f05fb271ddbcc7a6d.JPG"},6619:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/0011.1b56b9eb19e6b8baa0d9.JPG"},3076:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/0012.3044e24502289d4ae62f.JPG"},0:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/0013.e73705f6f757dcf353c7.JPG"},7415:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/0014.8829d7d240ce10dfc88d.JPG"},8895:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/0015.ff702ab5e5b6b6b116f0.JPG"},2743:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/0016.7c2c1f1131540bd2a798.JPG"},2686:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/0017.0ef58f50c22df630353b.JPG"},2457:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/0018.bf195692548637be4fb1.JPG"},2048:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/1357.eea7d0d20eea07fe0f5b.JPG"},2808:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/1547.3e82826a8c4af5237ed3.JPG"},365:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/2038.264c142de9cc8d8416a9.JPG"},6041:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/2826.033f9e277d754c506da7.JPG"},4339:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/3260.5f9c720a2595b3d90077.JPG"},9660:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/nba.fb65b6aa3a203cca2dd7.png"},934:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/tennis.be0db9560c1a48e2683a.png"}}]);
-//# sourceMappingURL=53.77e86cb0.chunk.js.map
+`,X=JSON.parse('{"000100.JPG":["people","nature"],"000200.JPG":["objects"],"000300.JPG":["nature"],"000400.JPG":["people","nature"],"000500.JPG":["objects"],"000600.JPG":["nature"],"000601.JPG":["objects"],"000700.JPG":["people","objects"],"000800.JPG":["people","nature"],"000801.JPG":["objects"],"000900.JPG":["animals"],"000901.JPG":["objects","nature"],"001000.JPG":["objects"],"001100.JPG":["objects"],"001200.JPG":["objects"],"001300.JPG":["nature"],"001400.JPG":["nature"],"001500.JPG":["people"],"001600.JPG":["objects"],"001700.JPG":["objects"],"001800.JPG":["people","nature"],"001900.JPG":["people"],"002000.JPG":["objects"],"002100.JPG":["objects","nature"],"002200.JPG":["animals"],"002300.JPG":["people","objects"],"002400.JPG":["objects"],"002500.JPG":["animals"],"002600.JPG":["objects"],"002700.JPG":["people"],"002800.JPG":["objects","nature"],"002900.JPG":["people","nature"]}');const ee=t.p+"static/media/blackjack.9f28c9c3386478704065beaf87d08b9b.svg";const ie=t.p+"static/media/dashboard.0d11cdd7e27907b1b7a3859d5d8b145c.svg";const te=t.p+"static/media/football.e80026b620a71d68c02f59c2632d4514.svg";const ae=t.p+"static/media/webscraping.44164dab492378c975021879c3bcb1e5.svg";const re=t.p+"static/media/maze.854045791bca60d6eeb1e3f9ec6c5718.svg";const ne=t.p+"static/media/chess-board.8ff910bcd8e57ae9e1f7922c1688665d.svg";var oe=t(2318),se=t(9660),de=t(934),xe=t(184);const pe="https://sndw1.shinyapps.io/dashboard/",ce="https://github.com/danielwong83/blackjack",he="https://github.com/danielwong83/yahoo_finance_scraper",le="https://github.com/danielwong83/maze_game",me=t(7590),ge=me.keys().sort().map((e=>({fileName:e.replace(/^\.\//,""),src:me(e)}))),fe=[{id:"nature",label:"Nature"},{id:"people",label:"People"},{id:"animals",label:"Animals"},{id:"objects",label:"Objects"}],be=()=>{const e=(0,a.useRef)(null),[i,t]=(0,a.useState)(null),[r,n]=(0,a.useState)(!1),o=(0,a.useMemo)((()=>null==i?ge:ge.filter((e=>{const t=X[e.fileName];return Array.isArray(t)&&t.includes(i)}))),[i]),s=(0,a.useCallback)((e=>{t((i=>i===e?null:e))}),[]);(0,a.useLayoutEffect)((()=>{const i=e.current;i&&(i.scrollLeft=0,i.scrollTop=0)}),[i]);const d=Math.min(o.length,12),x=e=>{e.preventDefault()};return(0,xe.jsxs)(l,{"aria-label":"Film photography gallery",children:[(0,xe.jsx)(y,{role:"group","aria-label":"Photo categories",children:(0,xe.jsxs)(G,{children:[(0,xe.jsx)(J,{children:fe.map((e=>{const t=i===e.id;return(0,xe.jsx)(z,{type:"button",$active:t,"aria-pressed":t,onClick:()=>s(e.id),children:e.label},e.id)}))}),(0,xe.jsx)(k,{type:"button","aria-label":r?"Show film strip in color":"Show film strip in grayscale","aria-pressed":r,$grayscaleOn:r,onClick:()=>n((e=>!e))})]})}),(0,xe.jsx)(m,{children:(0,xe.jsx)(h,{children:0===o.length?(0,xe.jsx)(Z,{children:"No photos match this category yet. Choose another category, clear the selection, or add labels in src/data/filmCategories.json."}):(0,xe.jsx)(g,{children:(0,xe.jsx)(f,{ref:e,children:(p=o,c=d,$=r,(0,xe.jsxs)(b,{onContextMenu:x,children:[(0,xe.jsx)(w,{"aria-hidden":!0}),(0,xe.jsx)(u,{"data-film-strip-frames":!0,children:p.map(((e,i)=>{let{src:t,fileName:a}=e;return(0,xe.jsx)(j,{children:(0,xe.jsx)(P,{onContextMenu:x,children:(0,xe.jsx)(v,{src:t,alt:"","data-film-grayscale":$?"true":void 0,loading:i<c?"eager":"lazy",draggable:!1,onDragStart:x})})},a)}))}),(0,xe.jsx)(w,{"aria-hidden":!0,$isBottom:!0})]}))})})})})]});var p,c,$},we=()=>(0,xe.jsx)(o,{children:(0,xe.jsxs)(s,{children:[(0,xe.jsxs)(d,{children:[(0,xe.jsx)(L,{children:"about me"}),(0,xe.jsx)(x,{children:(0,xe.jsxs)(c,{children:[(0,xe.jsx)(S,{bold:!0,children:"my services (use at your own risk):"}),(0,xe.jsxs)(T,{children:["\u2022"," wedding photography on digital film"]}),(0,xe.jsxs)(T,{children:["\u2022"," disney+ show recommendations"]})]})})]}),(0,xe.jsx)(M,{children:"photography"}),(0,xe.jsx)(be,{}),(0,xe.jsx)(M,{children:"technical projects"}),(0,xe.jsxs)(_,{children:[(0,xe.jsxs)(A,{children:[(0,xe.jsx)(W,{href:"/",children:(0,xe.jsx)(R,{src:de})}),(0,xe.jsxs)(N,{children:[(0,xe.jsx)(F,{children:(0,xe.jsx)(W,{href:"/",children:"Tennis Arbitrage"})}),(0,xe.jsx)(E,{children:"No Description Available"})]})]}),(0,xe.jsxs)(C,{children:[(0,xe.jsx)(W,{href:"/",children:(0,xe.jsx)(R,{src:se})}),(0,xe.jsxs)(N,{children:[(0,xe.jsx)(F,{children:(0,xe.jsx)(W,{href:"/",children:" Systematic Spread Trading in the NBA"})}),(0,xe.jsx)(V,{children:"Prediction model for spread trading between Team A and Team B "})]})]}),(0,xe.jsxs)(C,{children:[(0,xe.jsx)(W,{href:"/",children:(0,xe.jsx)(Y,{src:te})}),(0,xe.jsxs)(N,{children:[(0,xe.jsx)(F,{children:(0,xe.jsx)(W,{href:"/",children:"Football xG Modelling + Betting"})}),(0,xe.jsx)(V,{children:"xG prediction model for football (soccer) matches"})]})]}),(0,xe.jsxs)(C,{children:[(0,xe.jsx)(W,{href:le,target:"_blank",rel:"noopener noreferrer",children:(0,xe.jsx)(Y,{src:re})}),(0,xe.jsxs)(N,{children:[(0,xe.jsx)(F,{children:(0,xe.jsx)(W,{href:le,target:"_blank",rel:"noopener noreferrer",children:"Maze Memory Game"})}),(0,xe.jsx)(V,{children:"A game where you have to have to memorize the path process to reach the finishing point "})]})]}),(0,xe.jsxs)(C,{children:[(0,xe.jsx)(W,{href:pe,target:"_blank",rel:"noopener noreferrer",children:(0,xe.jsx)(q,{src:ie})}),(0,xe.jsxs)(N,{children:[(0,xe.jsx)(F,{children:(0,xe.jsx)(W,{href:pe,target:"_blank",rel:"noopener noreferrer",children:"Actuarial Dashboard"})}),(0,xe.jsx)(V,{children:"A dashboard with relevant actuarial statistics for the life insurance industry, including mortality and critical illness data."})]})]}),(0,xe.jsxs)(C,{children:[(0,xe.jsx)(W,{href:he,target:"_blank",rel:"noopener noreferrer",children:(0,xe.jsx)(H,{src:ae})}),(0,xe.jsxs)(N,{children:[(0,xe.jsx)(F,{children:(0,xe.jsx)(W,{href:he,target:"_blank",rel:"noopener noreferrer",children:"Yahoo Finance Scraper"})}),(0,xe.jsx)(V,{children:"A tool that scrapes Yahoo Finance and finds current and historic prices of financial derivatives, and data can be exported to an excel."})]})]}),(0,xe.jsxs)(C,{children:[(0,xe.jsx)(W,{href:ce,target:"_blank",rel:"noopener noreferrer",children:(0,xe.jsx)(K,{src:ee})}),(0,xe.jsxs)(N,{children:[(0,xe.jsx)(F,{children:(0,xe.jsx)(W,{href:ce,target:"_blank",rel:"noopener noreferrer",children:"BlackJack (4 Players)"})}),(0,xe.jsx)(V,{children:"A recreation of the famous casino game, and one of my first code where OOP was utilised."})]})]})]}),(0,xe.jsx)(M,{children:"archives"}),(0,xe.jsxs)(O,{children:[(0,xe.jsxs)(C,{children:[(0,xe.jsx)(W,{href:"/#/home_vers_1",children:(0,xe.jsx)(D,{children:"V1.0"})}),(0,xe.jsxs)(N,{children:[(0,xe.jsx)(F,{children:(0,xe.jsx)(W,{href:"/#/home_vers_1",children:"Landing Page"})}),(0,xe.jsx)(V,{children:"stickman"})]})]}),(0,xe.jsxs)(C,{children:[(0,xe.jsx)(W,{href:"/#/home_vers_2",children:(0,xe.jsx)(D,{children:"V2.0"})}),(0,xe.jsxs)(N,{children:[(0,xe.jsx)(F,{children:(0,xe.jsx)(W,{href:"/#/home_vers_2",children:"Landing Page"})}),(0,xe.jsx)(V,{children:"index card"})]})]}),(0,xe.jsxs)(C,{children:[(0,xe.jsx)(W,{href:"/#/home_vers_3",children:(0,xe.jsx)(D,{children:"V2.1"})}),(0,xe.jsxs)(N,{children:[(0,xe.jsx)(F,{children:(0,xe.jsx)(W,{href:"/#/home_vers_3",children:"Landing Page"})}),(0,xe.jsx)(V,{children:"name card"})]})]}),(0,xe.jsxs)(C,{children:[(0,xe.jsx)(W,{href:"/#/home_vers_4",children:(0,xe.jsx)(D,{children:"V3.0.1"})}),(0,xe.jsxs)(N,{children:[(0,xe.jsx)(F,{children:(0,xe.jsx)(W,{href:"/#/home_vers_4",children:"Landing Page"})}),(0,xe.jsx)(V,{children:"avatar"})]})]}),(0,xe.jsxs)(C,{children:[(0,xe.jsx)(W,{href:"/#/chelsea_21_22",children:(0,xe.jsx)(Q,{src:oe.Z})}),(0,xe.jsxs)(N,{children:[(0,xe.jsx)(F,{children:(0,xe.jsx)(W,{href:"/#/chelsea_21_22",children:"Chelsea 2021-2022"})}),(0,xe.jsx)(V,{children:"draggable components"})]})]}),(0,xe.jsxs)(C,{children:[(0,xe.jsx)(W,{href:"/#/chelsea",children:(0,xe.jsx)(Q,{src:oe.Z})}),(0,xe.jsxs)(N,{children:[(0,xe.jsx)(F,{children:(0,xe.jsx)(W,{href:"/#/chelsea",children:"Chelsea"})}),(0,xe.jsx)(V,{children:"my team tactics"})]})]}),(0,xe.jsxs)(C,{children:[(0,xe.jsx)(W,{href:"/#/chess",children:(0,xe.jsx)(Q,{src:ne})}),(0,xe.jsxs)(N,{children:[(0,xe.jsx)(F,{children:(0,xe.jsx)(W,{href:"/#/chess",children:"Chess"})}),(0,xe.jsx)(V,{children:"my chess journey"})]})]})]})]})})},7590:(e,i,t)=>{var a={"./000100.JPG":9514,"./000200.JPG":3144,"./000300.JPG":9932,"./000400.JPG":5829,"./000500.JPG":9146,"./000600.JPG":3903,"./000601.JPG":3052,"./000700.JPG":7740,"./000800.JPG":3179,"./000801.JPG":4614,"./000900.JPG":1229,"./000901.JPG":607,"./001000.JPG":5510,"./001100.JPG":6508,"./001200.JPG":522,"./001300.JPG":7485,"./001400.JPG":8146,"./001500.JPG":6893,"./001600.JPG":7393,"./001700.JPG":2514,"./001800.JPG":1265,"./001900.JPG":7672,"./002000.JPG":8057,"./002100.JPG":2633,"./002200.JPG":6536,"./002300.JPG":7487,"./002400.JPG":5411,"./002500.JPG":3381,"./002600.JPG":2105,"./002700.JPG":8317,"./002800.JPG":3406,"./002900.JPG":9071};function r(e){var i=n(e);return t(i)}function n(e){if(!t.o(a,e)){var i=new Error("Cannot find module '"+e+"'");throw i.code="MODULE_NOT_FOUND",i}return a[e]}r.keys=function(){return Object.keys(a)},r.resolve=n,e.exports=r,r.id=7590},9514:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/000100.25f7f33edd2b01e0a46d.JPG"},3144:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/000200.13c34007042f824051d5.JPG"},9932:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/000300.4fffbe570de62b5cb152.JPG"},5829:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/000400.4522aac739444e5c35a2.JPG"},9146:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/000500.53ebc49c970b3c5251b1.JPG"},3903:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/000600.9f662403ed7411e5a977.JPG"},3052:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/000601.ebbfa8f5ff86e0d60ca0.JPG"},7740:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/000700.bba127ea4d7e8a4e9167.JPG"},3179:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/000800.a1dc23e4572d07624c2a.JPG"},4614:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/000801.80e05decba99759eafef.JPG"},1229:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/000900.bc3a54f4f123078df1d5.JPG"},607:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/000901.d24da1dff461c7a7b5d6.JPG"},5510:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/001000.d42f05fb271ddbcc7a6d.JPG"},6508:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/001100.1b56b9eb19e6b8baa0d9.JPG"},522:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/001200.3044e24502289d4ae62f.JPG"},7485:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/001300.e73705f6f757dcf353c7.JPG"},8146:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/001400.8829d7d240ce10dfc88d.JPG"},6893:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/001500.ff702ab5e5b6b6b116f0.JPG"},7393:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/001600.7c2c1f1131540bd2a798.JPG"},2514:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/001700.0ef58f50c22df630353b.JPG"},1265:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/001800.bf195692548637be4fb1.JPG"},7672:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/001900.eea7d0d20eea07fe0f5b.JPG"},8057:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/002000.3e82826a8c4af5237ed3.JPG"},2633:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/002100.264c142de9cc8d8416a9.JPG"},6536:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/002200.033f9e277d754c506da7.JPG"},7487:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/002300.5f9c720a2595b3d90077.JPG"},5411:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/002400.133818a9eec5e5006c5c.JPG"},3381:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/002500.61d66d8d539e9d552bab.JPG"},2105:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/002600.d8a12682adf3bebfe874.JPG"},8317:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/002700.e49118c23bc8a2f323b7.JPG"},3406:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/002800.044ccc4a1f46a8617c5e.JPG"},9071:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/002900.fab450b881cda1256774.JPG"},9660:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/nba.fb65b6aa3a203cca2dd7.png"},934:(e,i,t)=>{"use strict";e.exports=t.p+"static/media/tennis.be0db9560c1a48e2683a.png"}}]);
+//# sourceMappingURL=53.81a0e508.chunk.js.map
